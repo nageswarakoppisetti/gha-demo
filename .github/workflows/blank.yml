@@ -10,4 +10,11 @@ jobs:
 
     steps:
       - name: Hello Step
-        run: echo "Welcome to GHA"
+        run: |
+          echo "Welcome to GitHub Actions"
+          echo "Learning DevOps"
+          echo "Learning CI/CD"
+          echo "Today we are practicing YAML"
+          pwd
+          ls -la
+          date

@@ -1,0 +1,9 @@
+name: hello world
+on: workflow_dispatch
+job:
+  hello
+  runs-on: ubuntu-lates
+  steps:
+  - name: hello step
+    run : "welcome to GHA"
+    
